@@ -1,0 +1,44 @@
+{
+  "claudeDesktop": {
+    "mcpServers": {
+      "voxelcraft-builder-mcp": {
+        "command": "node",
+        "args": [
+          "/ABSOLUTE/PATH/TO/voxelcraft-builder-mcp/dist/server.js",
+          "--stdio",
+          "--workspace",
+          "/ABSOLUTE/PATH/TO/voxelcraft-workspace"
+        ],
+        "env": {
+          "GEMINI_API_KEY": "${GEMINI_API_KEY}"
+        }
+      }
+    }
+  },
+  "cursor": {
+    "mcpServers": {
+      "voxelcraft-builder-mcp-stdio": {
+        "command": "npx",
+        "args": [
+          "tsx",
+          "/ABSOLUTE/PATH/TO/voxelcraft-builder-mcp/src/server.ts",
+          "--stdio",
+          "--workspace",
+          "/ABSOLUTE/PATH/TO/voxelcraft-workspace"
+        ]
+      },
+      "voxelcraft-builder-mcp-http": {
+        "url": "http://localhost:3000/mcp"
+      }
+    }
+  },
+  "customStreamableHttpClient": {
+    "transport": "streamable-http",
+    "url": "http://localhost:3000/mcp",
+    "healthUrl": "http://localhost:3000/health",
+    "headers": {
+      "Content-Type": "application/json",
+      "Accept": "application/json, text/event-stream"
+    }
+  }
+}

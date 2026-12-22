@@ -1,0 +1,6 @@
+{
+  "name": "voxelcraft-builder-mcp",
+  "description": "Production-ready MCP server for building, rigging, pixel-texturing, validating, and exporting low-poly 3D characters and objects (.bbmodel and .glb).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

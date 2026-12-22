@@ -1,0 +1,11 @@
+{
+  "name": "steampunk_man",
+  "description": "2-block steampunk humanoid rigged for Figura and external animation studios.",
+  "authors": [
+    "voxelcraft-builder-mcp"
+  ],
+  "color": "#D4A13C",
+  "autoScripts": [
+    "script"
+  ]
+}
